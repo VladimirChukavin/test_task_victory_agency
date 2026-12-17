@@ -1,0 +1,17 @@
+/* Стили поверх Bootstrap */
+
+#addUserBtn {
+  background-color: #425cbb;
+}
+
+#addUserBtn:hover {
+  background-color: #546cc3;
+}
+
+.navbar {
+  background-color: #151931;
+}
+
+.user-row {
+  cursor: pointer;
+}
