@@ -1,6 +1,6 @@
 # Byte-compiled / optimized / DLL files
 __pycache__/
-    *.py[codz]
+*.py[codz]
 *$py.class
 
 # C extensions
@@ -58,7 +58,7 @@ cover/
 
 # Django stuff:
 *.log
-*.sql
+# *.sql
 local_settings.py
 db.sqlite3
 db.sqlite3-journal
